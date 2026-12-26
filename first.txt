@@ -1,1 +1,4 @@
-main update for zad3 conflict
+HEAD
+main update for zad3 confli
+zad3 conflicting change
+2ad9344 (modify first.txt)
