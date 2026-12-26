@@ -1,4 +1,7 @@
 Хамаганов Кирилл
 newline1
 newline2
+HEAD
 changing...
+change
+17ef550 (change first.txt)
