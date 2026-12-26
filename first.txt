@@ -1,4 +1,1 @@
-Хамаганов Кирилл
-newline1
-newline2
-changing...
+main update for zad3 conflict
